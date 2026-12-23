@@ -5,4 +5,5 @@ All controllers route requests through a common service layer, which in turn del
 MySQL uses JPA entities while MongoDB uses document models.
 
 1. User accesses the Dashboard or appointment pages.
-2. 
+2. The request is forwarded to the appropreciated Thymeleaf or Rest controller.
+3. The controller calls the service layer.
